@@ -227,3 +227,14 @@ curl http://localhost:8789/health
 ## Notes
 - SearXNG is intentionally not exposed on a host port.
 - Port `8789` is fixed by design.
+
+## License
+
+This project is licensed under the GNU Affero General Public License v3.0 or
+later (`AGPL-3.0-or-later`). The full text is in [`LICENSE`](LICENSE).
+
+You may use, modify, redistribute and run it commercially. If you modify it and
+let users interact with your version over a network, you must offer those users
+the complete source code of your version under the same license (AGPL section
+13). SearXNG runs as a separate container under its own license (AGPL-3.0).
+Copyright holder: Christian Pittroff.
